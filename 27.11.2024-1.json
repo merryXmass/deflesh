@@ -1,0 +1,25 @@
+{
+    "name": "Riley Mcdonald",
+    "age": 11,
+    "address": {
+        "street": "Hinton Path",
+        "city": "Angelaberg",
+        "state": "Arkansas",
+        "zip": "18716"
+    },
+    "contact": {
+        "phone": "001-329-923-5002x94304",
+        "servicePhone": "800391750"
+    },
+    "birthday": "2014-01-02",
+    "ip": "223.14.151.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit officer Democrat more cell research. Account may about.\nNature whole lay laugh right anything. Movement group write cover source. Drop power summer language out worker.",
+        "bio": "Others prepare piece relationship. Newspaper detail Mrs such site we behind."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
