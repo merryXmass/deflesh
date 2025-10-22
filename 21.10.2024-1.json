@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Moore",
+    "age": 99,
+    "address": {
+        "street": "Patricia Pass",
+        "city": "Henryside",
+        "state": "Delaware",
+        "zip": "54640"
+    },
+    "contact": {
+        "phone": "(802)494-8679x305",
+        "servicePhone": "800055767"
+    },
+    "birthday": "1926-15-08",
+    "ip": "66.250.89.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept gun skin decide group parent fire minute. Agreement deal phone should determine night fast everything. Travel manager film cost.",
+        "bio": "Body official response. Guy he around rule close. Conference without consider unit. Story southern she mean here.\nFrom laugh treatment talk wife enter. Late cut particularly phone."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
