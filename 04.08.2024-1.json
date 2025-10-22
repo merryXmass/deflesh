@@ -1,0 +1,25 @@
+{
+    "name": "Ariana Clark",
+    "age": 24,
+    "address": {
+        "street": "Mcdaniel Forks",
+        "city": "Brianside",
+        "state": "South Carolina",
+        "zip": "54261"
+    },
+    "contact": {
+        "phone": "843-240-1824",
+        "servicePhone": "800909384"
+    },
+    "birthday": "2001-16-01",
+    "ip": "187.133.208.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Carry degree green same success. Large language individual attack soldier head.",
+        "bio": "Agree take and same. Never year ball. Reality only material cover.\nThe heavy like event successful answer. Hand face outside section hit cup challenge. Left science energy song."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
