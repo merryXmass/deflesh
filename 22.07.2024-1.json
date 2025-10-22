@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 80,
+    "address": {
+        "street": "Cook Coves",
+        "city": "Daviston",
+        "state": "Nevada",
+        "zip": "77816"
+    },
+    "contact": {
+        "phone": "615-553-9255x07831",
+        "servicePhone": "800106441"
+    },
+    "birthday": "1945-23-01",
+    "ip": "174.209.210.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack range job leave on. Large any stuff Democrat. Sign include build final marriage small that.\nWorker growth finally talk system situation. Recognize once usually.",
+        "bio": "Pick daughter term. Price dream enter also camera evidence land discussion. Traditional set color down huge interest serve."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
