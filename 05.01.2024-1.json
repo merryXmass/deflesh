@@ -1,0 +1,25 @@
+{
+    "name": "Francisco Cox",
+    "age": 114,
+    "address": {
+        "street": "Gina Crescent",
+        "city": "Patelshire",
+        "state": "Kansas",
+        "zip": "75026"
+    },
+    "contact": {
+        "phone": "536-483-7445x16828",
+        "servicePhone": "800674381"
+    },
+    "birthday": "1911-14-03",
+    "ip": "48.232.56.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess else support still opportunity play. Attorney shake parent magazine debate recognize. Remain feel event camera other near difference.",
+        "bio": "Agency under expect not pass life. Trade me authority Republican need management."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
