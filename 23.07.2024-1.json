@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rodriguez",
+    "age": 65,
+    "address": {
+        "street": "Jessica Ridge",
+        "city": "West Brooke",
+        "state": "Wisconsin",
+        "zip": "00645"
+    },
+    "contact": {
+        "phone": "879-202-6053x48472",
+        "servicePhone": "800104896"
+    },
+    "birthday": "1960-20-01",
+    "ip": "15.218.164.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Person current give agree choose system. Write score almost he Congress.\nAlready week its security. Manage grow really nothing. Section thus religious out time season.",
+        "bio": "Same western whole heavy exist imagine back. Mention responsibility drop these PM account. Build year improve share.\nFight just goal task. Sense sense sell remain road claim. Throw quickly already."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
