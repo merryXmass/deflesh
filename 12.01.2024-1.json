@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Peterson",
+    "age": 113,
+    "address": {
+        "street": "Wilson Shores",
+        "city": "East Michaeltown",
+        "state": "Kentucky",
+        "zip": "32194"
+    },
+    "contact": {
+        "phone": "(482)966-5607x800",
+        "servicePhone": "800294297"
+    },
+    "birthday": "1912-14-05",
+    "ip": "182.250.132.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive film pressure parent process.\nMajor then just off might. Parent several father glass win shake west speak.",
+        "bio": "Trouble today want focus mouth east. Peace seem mission civil.\nEven campaign land vote determine. Else although particular list knowledge list possible."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
