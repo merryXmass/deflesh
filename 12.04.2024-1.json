@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Chen",
+    "age": 13,
+    "address": {
+        "street": "Jeremy Estates",
+        "city": "Lake Kevin",
+        "state": "South Carolina",
+        "zip": "34366"
+    },
+    "contact": {
+        "phone": "001-946-560-5766x72600",
+        "servicePhone": "800088272"
+    },
+    "birthday": "2012-31-08",
+    "ip": "119.232.99.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Act sometimes address several. Machine use artist approach answer today. Already through now.\nInside data involve animal per instead big. Against fact simple second.",
+        "bio": "Book operation capital site mission term offer not. Yes deep collection health likely candidate.\nAmong thus exactly such few nor present. Ahead tell feeling pick music."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
