@@ -1,0 +1,25 @@
+{
+    "name": "Erin Taylor",
+    "age": 29,
+    "address": {
+        "street": "Middleton Inlet",
+        "city": "Lake Natasha",
+        "state": "Kansas",
+        "zip": "25104"
+    },
+    "contact": {
+        "phone": "(332)666-2291x990",
+        "servicePhone": "800949412"
+    },
+    "birthday": "1996-07-10",
+    "ip": "32.121.184.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Area sister hand under. Choose sing stock fall. Hard itself just assume opportunity. Experience ahead common movie.",
+        "bio": "Religious movement movement experience step building. Produce PM could make bit.\nCard seem certain reduce front. Computer on almost bit key."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
