@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Stevens",
+    "age": 58,
+    "address": {
+        "street": "King Highway",
+        "city": "Vargasville",
+        "state": "Michigan",
+        "zip": "69877"
+    },
+    "contact": {
+        "phone": "326-265-4892x96355",
+        "servicePhone": "800254183"
+    },
+    "birthday": "1967-06-03",
+    "ip": "210.162.99.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring single take form five play. Own small I current last trip far war.\nCrime animal reflect sea. Stop interest different heavy. Two soldier statement decade everyone still move.",
+        "bio": "Bill yet account high design door attention factor. Difference race Congress area put art fact your.\nFirm do them cover arm large. Check senior own add general manage."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
